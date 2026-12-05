@@ -2,8 +2,6 @@
 
 Dokumen ini mengidentifikasi sembilan dataset ke dalam tiga jenis klasifikasi, yaitu multilabel, binary, dan multiclass. Pembahasan difokuskan pada bentuk data, fitur, target, alasan pengelompokan, serta karakteristik utama setiap dataset.
 
-> **Catatan:** Struktur kolom, jumlah kelas, dan distribusi label pada dataset yang belum dijelaskan secara lengkap di halaman sumber perlu diperiksa kembali setelah file diunduh.
-
 ---
 
 # 1. Multilabel Classification
@@ -170,7 +168,7 @@ Multiclass classification adalah klasifikasi ketika satu data hanya memiliki sat
 
 ---
 
-# 5. Kesimpulan Singkat
+# 5. Kesimpulan 
 
 Sembilan dataset tersebut mewakili tiga jenis klasifikasi dengan karakteristik target yang berbeda. Multilabel memungkinkan satu data memiliki beberapa label, binary hanya memiliki dua pilihan kelas, sedangkan multiclass memilih satu kelas dari tiga atau lebih kategori. Penentuan jenis klasifikasi harus didasarkan pada struktur label asli dataset. Oleh karena itu, pemeriksaan file dan distribusi label tetap diperlukan sebelum proses pemodelan.
 
